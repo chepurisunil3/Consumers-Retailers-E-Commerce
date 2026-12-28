@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "retailers",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["start", "--prefix", "retailers"],
+      "port": 3000
+    },
+    {
+      "name": "consumers",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["start", "--prefix", "consumers"],
+      "port": 3002
+    }
+  ]
+}
